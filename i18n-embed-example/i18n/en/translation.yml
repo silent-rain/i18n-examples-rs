@@ -1,0 +1,14 @@
+en:
+  template:
+    not_found: "Template not found (hot-reload test)"
+    create_success: "Template created successfully"
+    update_success: "Template updated successfully"
+    delete_success: "Template deleted successfully"
+  
+  errors:
+    db_error: "Database error: %{details}"
+    validation_error: "Validation error"
+  
+  messages:
+    welcome: "Welcome, %{name}!"
+    items_count: "%{count} items"

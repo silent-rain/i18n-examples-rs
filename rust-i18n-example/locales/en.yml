@@ -1,0 +1,22 @@
+en:
+  template:
+    not_found: "Template not found"
+    create_success: "Template created successfully"
+    update_success: "Template updated successfully"
+    delete_success: "Template deleted successfully"
+    list_failed: "Failed to query template list"
+    create_failed: "Failed to create template"
+    update_failed: "Failed to update template"
+    delete_failed: "Failed to delete template"
+  
+  errors:
+    db_error: "Database error: %{details}"
+    validation_error: "Validation error: %{field}"
+    unauthorized: "Unauthorized"
+    forbidden: "Forbidden"
+  
+  messages:
+    welcome: "Welcome, %{name}!"
+    items_count: |
+      %{count} item
+      count_plural: "%{count} items"

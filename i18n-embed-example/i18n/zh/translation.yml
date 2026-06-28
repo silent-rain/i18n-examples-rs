@@ -1,0 +1,14 @@
+zh:
+  template:
+    not_found: "模板不存在（热更新测试）"
+    create_success: "模板创建成功"
+    update_success: "模板更新成功"
+    delete_success: "模板删除成功"
+  
+  errors:
+    db_error: "数据库错误：%{details}"
+    validation_error: "验证错误"
+  
+  messages:
+    welcome: "欢迎，%{name}！"
+    items_count: "%{count} 个项目"
